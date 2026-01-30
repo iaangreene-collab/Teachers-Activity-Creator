@@ -1,0 +1,5 @@
+{
+  "name": "Teacher Activity Generator",
+  "description": "Creates custom educational activities for grades 3-7 and verifies their accuracy and grade-appropriateness using a dual-AI system.",
+  "requestFramePermissions": []
+}
